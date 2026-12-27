@@ -1,0 +1,17 @@
+{
+  "name": "winter-drift-duty",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clear three snowed-in cabins with a little plow, a ticking clock and a street map that changes each shift.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/drift-duty/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/drift-duty/roads.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py drift-duty"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
